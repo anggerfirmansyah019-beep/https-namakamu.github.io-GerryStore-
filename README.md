@@ -1,0 +1,1 @@
+# https-namakamu.github.io-GerryStore-
